@@ -14,3 +14,4 @@
 # No permitidos
 
 - CSS frameworks en general (Bootstrap, Foundation, grids, etc)
+- [passport](https://www.npmjs.com/package/passport)
