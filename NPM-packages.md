@@ -8,6 +8,7 @@
 - [koa-logger](https://github.com/koajs/logger)
 - [koa-router](https://github.com/alexmingoia/koa-router)
 - [koa-session](https://github.com/koajs/session)
+- [normalize.css](https://necolas.github.io/normalize.css)
 - [sequelize](https://github.com/sequelize/sequelize)
 - [sequelize-cli](https://github.com/sequelize/cli)
 
